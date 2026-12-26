@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise4</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Full Name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" reqiuired placeholder="Email Address"><br><br>
+        <label for="contect">Contact Number </label>
+        <input type="tel" id="contect" name="contect">
+        <fieldset>
+            <legend >Preferred Day(s) of Attendance: </legend>
+            <label for ="attendance">Day 1</label>
+            <input type="radio" id="attendance1" name="attendance" value="Day 1">
+            <label for="attendance1">Day 1</label>
+            <input type="radio" id="attendance2" name="attendance" value="Day 2">
+            <label for="attendance2">Day 3</label>
+            <input type="radio" id="attendance3" name="attendance" value="Day 3">
+        </fieldset>
+        <fieldset>
+            <legend>Interest Section </legend>
+            <label for="interest">Web</label>
+            <input type="checkbox" id="interest1" name="interest" value="Web">
+            <label for="interest1">Ai</label>
+            <input type="checkbox" id="interest" name="interest" value="Ai">
+            <label for="interest">Data Science</label>
+            <input type="checkbox" id="interest" name="interest" value="Data Science">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences Section: </legend>
+            <label for="preference1">Vegetarian</label>
+            <input type="checkbox" id="preference1" name="preference" value="Vegetarian">
+            <label for="preference">Vegan</label>
+            <input type="checkbox" id="preference" name="preference" value="Non-Vegetarian">
+            <label for="preference">Gluten-Free</label>
+            <input type="checkbox" id="preference" name="preference" value="Gluten-Free">
+        </fieldset>
+        <textarea name="message" rows="4" cols="50" placeholder="Enter your comment here..."></textarea><br><br>
+        <label for ="check">Send me updates</label>
+        <input type="checkbox" id="check" name="check" value="updates"><br>
+        <input type="submit" value="Submit"> 
+    </form>
+</body>
+</html>
